@@ -1,0 +1,14 @@
+.env
+dist
+node_modules
+.eliza
+
+CLAUDE.md
+
+src/__tests__
+nul
+
+.dockerignore
+docker-compose.yml
+Dockerfile.env
+*.bak
